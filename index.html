@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daymark — Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <aside class="sidebar">
+        <div class="logo">
+            <span class="logo-icon">D</span>
+            <span>daymark</span>
+        </div>
+
+        <div class="sidebar-label">WORKSPACE</div>
+
+        <nav class="navigation">
+            <button class="nav-item active">
+                <span>◷</span> Мои задачи
+            </button>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-note">
+                <span class="note-icon">✦</span>
+                <p>Маленькие шаги каждый день приводят к большим результатам.</p>
+            </div>
+            <span class="version">DAYMARK · 2026</span>
+        </div>
+    </aside>
+
+    <main class="main">
+        <header class="topbar">
+            <span class="breadcrumb">Workspace / Tasks</span>
+            <span class="status"><span></span> Личный планировщик</span>
+        </header>
+
+        <section class="content">
+            <div class="heading">
+                <div>
+                    <p class="eyebrow">ВАШЕ ПРОСТРАНСТВО</p>
+                    <h1>День за днём<span>.</span></h1>
+                    <p class="description">Сосредоточьтесь на том, что действительно важно.</p>
+                </div>
+                <div class="date-label" id="current-date"></div>
+            </div>
+
+            <section class="overview">
+                <div class="overview-text">
+                    <span class="overview-label">ВАШ ПРОГРЕСС</span>
+                    <h2 id="progress-title">Начнём с малого</h2>
+                    <p id="progress-description">Добавьте первую задачу и задайте ритм своему дню.</p>
+                </div>
+
+                <div class="progress-area">
+                    <div class="progress-numbers">
+                        <strong id="progress-percent">0%</strong>
+                        <span id="progress-count">0 из 0</span>
+                    </div>
+                    <div class="progress-track">
+                        <div id="progress-bar"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="tasks-section">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">ВАШ СПИСОК</p>
+                        <h2>Задачи</h2>
+                    </div>
+                    <span class="task-total" id="task-total">0 задач</span>
+                </div>
+
+                <form id="task-form" class="task-form">
+                    <span class="plus">+</span>
+                    <input
+                        type="text"
+                        id="task-input"
+                        placeholder="Что нужно сделать?"
+                        maxlength="150"
+                        autocomplete="off"
+                    >
+                    <button type="submit">Добавить <span>↗</span></button>
+                </form>
+
+                <div class="filters">
+                    <button class="filter active" data-filter="all">Все</button>
+                    <button class="filter" data-filter="active">Активные</button>
+                    <button class="filter" data-filter="completed">Выполненные</button>
+                    <button id="clear-completed">Очистить выполненные</button>
+                </div>
+
+                <ul id="task-list"></ul>
+
+                <div id="empty-message" class="empty-state">
+                    <span>✳</span>
+                    <h3>Здесь пока спокойно</h3>
+                    <p>Добавьте задачу, чтобы начать свой список.</p>
+                </div>
+            </section>
+
+            <footer class="footer">
+                <span>DAYMARK — MAKE TODAY COUNT.</span>
+                <span>Ваш прогресс сохраняется автоматически</span>
+            </footer>
+        </section>
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
